@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-105451-B12F-ShannonDistinctLineSumsMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "293a1e30cf6001c07fcc17ba845916f0326c63ae1064bc4b45376933b50284af",
+      "source": {
+        "revision": "90037236d45beb92b8eb67b9e69b967b19f1aea7",
+        "path": "README.md",
+        "sha256": "3e31103d9435629e477c801b8334c17f211f9b3f1ff2d374eb279c57654c51a0",
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A398149, revision fifteen, lines five and six, finite maximum and a specified occurrence.",
+        "prior_credit": "Scott R. Shannon reported the computation in July 2026 and supplied a shorter table. Sudharsan Rajendiran and stjordanis recorded the rule and structural results in Open Math Agents."
+      },
+      "reading": {
+        "en": {
+          "statement": "The maximum among $a(1),\\ldots,a(10^7)$ is $248$, and $a(6454127)=248$.",
+          "title": "The maximum in the first ten million terms of Shannon’s spiral with distinct line sums",
+          "value": "A single unusually large entry gives a lower bound on the maximum. Establishing the maximum requires checking all other placements as well."
+        },
+        "zh": {
+          "statement": "在 $a(1),\\ldots,a(10^7)$ 中，最大值为 $248$，并且 $a(6454127)=248$。",
+          "title": "Shannon 行列和互异螺旋前一千万项的最大值",
+          "value": "一个很大的数只能给出最大值的下界。确定最大值还需要检查其余每一格。"
+        }
+      }
+    }
+  }
 }
